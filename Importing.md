@@ -6,7 +6,7 @@
 
 3. Go to /plu/ral, and run /import, with the `file_url` argument set to the link you copied from step 2
 
-- note, large imports can take a while, particularly if you have a lot of avatars.
+- note: large imports can take a while, particularly if you have a lot of avatars.
 
 # Importing from Tupperbox
 
@@ -16,4 +16,4 @@
 
 3. Go to /plu/ral, and run /import, with the `file_url` argument set to the link you copied from step 2
 
-- note, large imports can take a while, particularly if you have a lot of avatars.
+- note: large imports can take a while, particularly if you have a lot of avatars.
