@@ -9,9 +9,9 @@ This involves creating a bot, and giving the token token to /plu/ral so it can b
 #### Restrictions
 - Member names must be at most 32 characters, with group tag, if included
 
-Due to the way Discord works, you will have to create a bot for each member, if you have more than 25 members, head to the [Discord Developer Portal](<https://discord.com/developers/applications>), and in the Teams tab, click "New Team", then when creating your applications, set them to that team.
-
-A team can only have 25 applications, but as far as I'm aware, there's no limit to the number of teams you can have, so create as many teams as needed.
+#### If you have more than 25 members
+- Due to the way Discord works, you will have to create a bot for each member, if you have more than 25 members, head to the [Discord Developer Portal](<https://discord.com/developers/applications>), and in the Teams tab, click "New Team", then when creating your applications, set them to that team.
+- A team can only have 25 applications, but as far as I'm aware, there's no limit to the number of teams you can have, so create as many teams as needed.
 
 #### Creating the Bot
 - Head to the [Discord Developer Portal](<https://discord.com/developers/applications>)
